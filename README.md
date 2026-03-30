@@ -31,7 +31,7 @@ Or without installation:
 
 ### Go
 ```bash
-go install github.com/swimburger/intro/packages/go/swimburger@latest
+go install github.com/Swimburger/intro/packages/swimburger@latest
 swimburger
 ```
 
@@ -42,7 +42,7 @@ This repository contains multiple packages, one for each platform:
 - `packages/npx` - Node.js package for npx
 - `packages/dotnet` - .NET global tool
 - `packages/python` - Python package
-- `packages/go` - Go module
+- `packages/swimburger` - Go module
 
 Each package is independently versioned and published to its respective registry.
 

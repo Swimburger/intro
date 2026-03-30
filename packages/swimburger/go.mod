@@ -1,4 +1,4 @@
-module github.com/Swimburger/intro/packages/go
+module github.com/Swimburger/intro/packages/swimburger
 
 go 1.21
 

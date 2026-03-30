@@ -6,13 +6,13 @@ Personal intro card for the terminal.
 
 Install:
 ```bash
-go install github.com/swimburger/intro/packages/go/swimburger@latest
+go install github.com/Swimburger/intro/packages/swimburger@latest
 swimburger
 ```
 
 Or run directly:
 ```bash
-go run github.com/swimburger/intro/packages/go/swimburger@latest
+go run github.com/Swimburger/intro/packages/swimburger@latest
 ```
 
 ## Local Development
